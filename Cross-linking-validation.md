@@ -1,5 +1,3 @@
-**Cross-linking validation**
-
 *Reference based on CATH-S40 (V4.1) analysis with Topolink (v17.091) https://gibhub.com/mcubeg/topolink*
 
 ```
