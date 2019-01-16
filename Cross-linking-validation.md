@@ -1,3 +1,5 @@
+Cross-linking data has been usually validated evaluating the Euclidean distance between residues which depends only on the cross-linker length which will define an upper limit indiscriminately of the residues nature. We introduce a statistical analysis which considers the physical nature (the topological distance) of the cross-linking experiment by using Topolink. This distance depends on the cross-linker length and the nature of the residues, as expected. The statistical limits guarantee there will be a confirmation of the two side chain in which the reactive atoms are at the maximum distance defined by the cross-linker.
+
 *Reference based on CATH-S40 (V4.1) analysis with Topolink (v17.091) https://gibhub.com/mcubeg/topolink*
 
 ```
